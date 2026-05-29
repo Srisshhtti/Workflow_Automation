@@ -56,13 +56,3 @@ Workflow_Automation/
 * 📄 cleaned_jobs.csv
 * 📊 Analytics charts & reports
 
----
-
-## Author
-
-**Srishti**
-
-GitHub: [https://github.com/Srisshhtti](https://github.com/Srisshhtti)
-
-```
-```
